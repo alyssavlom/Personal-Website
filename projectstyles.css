@@ -1,0 +1,150 @@
+:root {
+    --clr-primary: #00521F;
+    --clr-secondary: #00752D;
+    --clr-bg: #FFFFFF;
+    --clr-neutral: #f4f4f4;
+    --clr-text: #222;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*body*/
+body {
+    font-family: "Oswald", sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--clr-text);
+    background-color: var(--clr-bg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* header */
+header {
+    background-color: var(--clr-primary);
+    color: var(--clr-bg);
+    padding: 1.5rem;
+}
+
+header h2 {
+    font-weight: 600;
+}
+
+h1, h2, h3 {
+    font-weight: 500;
+}
+
+h1 { font-size: 2.986rem;
+}
+h2 { font-size: 2.488rem;
+}
+h3 { font-size: 2.074rem;
+}
+
+/* nav */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: 1rem;
+    background-color: var(--clr-neutral);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--clr-primary);
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--clr-secondary);
+}
+
+nav a:active {
+    opacity: 0.7;
+}
+
+/* main */
+main {
+    flex: 1;
+    width: 85%;
+    max-width: 900px;
+    margin: 2rem auto;
+}
+
+/* title */
+main h1 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* cards */
+.project {
+    background-color: var(--clr-neutral);
+    border-radius: 16px;
+    overflow: hidden;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.project img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.project h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.project p {
+    max-width: 65ch;
+}
+
+/* footer */
+footer {
+    margin-top: auto;
+    text-align: center;
+    padding: 1.5rem;
+    background-color: var(--clr-primary);
+    color: var(--clr-bg);
+}
+
+footer i{
+    font-size: large;
+    justify-content: center;
+    color: var(--clr-bg);
+}
+
+/* min width */
+@media (min-width: 768px) {
+    main {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    main h1 {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (min-width: 1024px) {
+    main {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    main h1 {
+        grid-column: 1 / -1;
+    }
+}
